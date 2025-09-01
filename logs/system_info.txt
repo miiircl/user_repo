@@ -1,0 +1,37 @@
+
+
+[---------] SYSTEM INFO [---------]
+
+Python Version:
+  3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:45:31) [GCC 13.3.0]
+
+Platform Information:
+  System: Linux
+  Release: 5.15.0-139-generic
+  Version: #149-Ubuntu SMP Fri Apr 11 22:06:13 UTC 2025
+  Machine: x86_64
+  Processor: x86_64
+
+CPU Information:
+  Physical cores: 8
+  Total cores: 16
+  Max Frequency: 3500.00 Mhz
+  Current Frequency: 1199.96 Mhz
+
+Memory Information:
+  Total: 125.70 GB
+  Available: 66.39 GB
+  Used: 30.06 GB
+
+Disk Information (>80%):
+
+
+NVIDIA GPU Information:
+  GPU: NVIDIA GeForce RTX 3060
+    Memory Total: 12288 MB
+    Memory Used: 9507 MB
+    Memory Free: 2414 MB
+    Temperature: 40°C
+    Utilization: 0%
+
+[---------] SYSTEM INFO [---------]
